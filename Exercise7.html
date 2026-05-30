@@ -1,0 +1,31 @@
+<!-- 
+ 
+Video Invite
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Invite</title>
+<script>
+  function readyVideo(){
+    document.getElementById("msg").innerHTML="Video Ready to Play !!";
+  }
+  window.onbeforeunload=function(){
+    return "Leave Page??";
+  }
+</script>
+
+</head>
+<body>
+  <video src="Events/sample.mp4" controls width="500"
+  oncanplay="readyVideo()"
+  ></video>
+  <p id="msg">
+
+  </p>
+</body>
+</html>

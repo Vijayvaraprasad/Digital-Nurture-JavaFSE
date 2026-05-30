@@ -1,0 +1,52 @@
+<!-- 
+
+
+ Event Handling 
+ 
+ -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Handling</title>
+  <script>
+   function validatePhone(){
+    alert("Phone Validated");
+   }
+  function displayFee(){
+    alert("Fee=456789Rs");
+  }
+  function submitForm(){
+    alert("Form Submitted");
+  }
+  function countChars(){
+    let count =document.getElementById("feedback").value.length;
+    document.getElementById("count").innerHTML=count;
+  }
+
+  </script>
+</head>
+<body>
+  Phone :
+  <input type="text" onblur="validatePhone()">
+  <br><br>
+  <select onchange="displayFee()">
+    <option >Music</option>
+    <option >Sports</option>
+  </select>
+  <br><br>
+  <button onclick="submitForm()">Submit</button>
+   <br><br>
+   <textarea  id="feedback" onkeyup="countChars()"></textarea>
+  <br><br>
+  <img src="Events/event.jpg" width="150" ondblclick="enlargeImage(this)">
+  <p>
+    Characters:
+    <span id="count">0</span>
+  </p>
+</body>
+</html>

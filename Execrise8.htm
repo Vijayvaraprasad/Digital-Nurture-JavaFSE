@@ -1,0 +1,47 @@
+<!-- 
+ 
+Local Storage & Session Storage 
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Storage Example</title>
+
+<script>
+  function savePreference(){
+    let event=document.getElementById("event").value;
+    localStorage.setItem(
+      "preferredEvent",
+      event
+    );
+  }
+
+function loadPreference(){
+  document.getElementById("event").value=localStorage.setItem(
+    "preferrefEvent"
+  );
+}
+function clearStorage(){
+  localStorage.clear();
+  sessionStorage.clear();
+  alert("Storage Cleared!!");
+}
+
+</script>
+
+</head>
+<body onload="loadPreference()">
+  <select  id="event" onchange="savePreference()">
+<option >Music</option>
+<option >Sports</option>
+<option >Food</option>
+  </select>
+  <br><br>
+  <button onclick="clearStorage()">Clear Preferences</button>
+  
+</body>
+</html>
